@@ -2,6 +2,8 @@
 
 **HH Goa 2026 · Shortlisting Task 3**
 
+**Scope:** Experimental hackathon proof of concept. Face data is sensitive; any real-world use would require appropriate authorization, consent, legal review and privacy safeguards. This is not a validated identity-verification service.
+
 A pipeline that takes a face scan, finds a matching post on social media / the web
 via a real reverse-image search, then anchors a fingerprint of that discovery on a
 blockchain so it can be independently re-verified and shown to be tamper-evident.
